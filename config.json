@@ -1,0 +1,13 @@
+{
+  "application": {
+    "name": "Weather App",
+    "version": "0.1",
+    "description": "Basic weather app",
+    "author": "Rohan Deuja <c0957767>",
+    "api_key": "bc2a727dddcf99d9112cfac8065f2c3b"
+  },
+  "weather": {
+    "city": "Sarnia",
+    "update_interval": 3
+  }
+}
